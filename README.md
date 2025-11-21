@@ -11,5 +11,5 @@ Currently, two official plugins are available:
 > npm i
 
 > npm run dev
-
-# Mayukh be sure to create a backend one again...
+ # DONT TOUCH THIS CODE CONTAIN MALWARES #
+ 
